@@ -116,7 +116,7 @@ Bangalore University
 ## 🤝 Connect With Me
 
 - 💻 GitHub: https://github.com/rakshitha-shrinivas
-- 🔗 LinkedIn:www.linkedin.com/in/rakshitha-s19
+- 🔗 LinkedIn:www.linkedin.com/in/rakshitha-shrinivas
 
 ---
 
